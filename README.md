@@ -17,6 +17,17 @@ The main goal of the project was to practice Object-Oriented Programming (OOP), 
 - 👑 Pawn promotion – promotion to a queen, rook, bishop or knight.
 - 🏁 Checkmate and stalemate detection – automatically detects the end of the game.
 
+## Screenshots
+
+### Initial Position
+![Initial chessboard](media/initial.png)
+
+### Midgame
+![Midgame gameplay](media/midgame.png)
+
+### Checkmate
+![Checkmate detection](media/checkmate.png)
+
 ## Technologies
 - C++
 - Object-Oriented Programming
