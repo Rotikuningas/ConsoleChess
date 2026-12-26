@@ -1,5 +1,5 @@
-﻿#include"Piece.h"
-#include"Board.h"
+﻿#include"Piece.hpp"
+#include"Board.hpp"
 
 int turnCounter{ 1 }, moveCounter{ 1 };
 
